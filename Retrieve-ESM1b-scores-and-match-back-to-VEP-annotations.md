@@ -41,7 +41,7 @@ module load python
 python /u/project/arboleda/DATA/OTHER/ESM1b_scores/get_variant_scores.py -o $output $uniprot_id
 ```
 
-Alternatively, you may use `get_ESM1b.sh`. This program will also allow you to submit a job to Hoffman2 in the case that your input file is too large and requires a longer time to retrieve the data. Download the .sh file from the repository and upload it onto your personal directory on Hoffman2. Edit the file using `vim get_ESM1b.sh`. Press the `i` key on your keyboard to edit.
+Alternatively, you may use `get_ESM1b.sh`. This program will also allow you to submit a job to Hoffman2 in the case that your input file is too large and requires a longer time to retrieve the data. Download the .sh file from the repository and upload it onto your personal directory on Hoffman2. Edit the file using `vim get_ESM1b.sh`. Press the `i` key on your keyboard to enter "INSERT" mode and use arrow keys to navigate.
 
 Replace the text following `dir=` with the filepath of your personal directory on Hoffman2.
 ```
