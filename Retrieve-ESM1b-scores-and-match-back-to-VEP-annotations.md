@@ -34,7 +34,7 @@ Results > Unique results only > Go
 
 Download the results from BioMart and upload them to your Google Drive data folder. Run cell [3] to get a final list of all UniProtKB IDs associated with your variants called "run_ESM1b.csv". Download it from your data folder on Google Drive and upload it onto Hoffman2 where you will use `get_variant_scores.py` to retrieve the ESM1b scores.
 
-If using `get_ESM1b.sh`, your output will be called "ESM1b_scores.csv". This file can be uploaded to your Google Drive data folder and cell [4] can be run immediately. If your output is NOT labeled "ESM1b_scores.csv", you must edit the following code with the correct name of your output file before running it.
+If using `get_ESM1b.sh`, your output will be called "ESM1b_scores.csv". This file can be uploaded to your Google Drive data folder and cell [4] can be run immediately. Note that you may need to edit the Hoffman2 program with `vim get_ESM1b.sh` with the correct filepaths if you decide to use this program. Otherwise, if your output is NOT labeled "ESM1b_scores.csv", you must edit the following code with the correct name of your output file before running it.
 
 `ESM1b_scores = pd.read_csv(filepath + "ESM1b_scores.csv")`
 
