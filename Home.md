@@ -1,0 +1,1 @@
+This repository contains information on how to add a column of ESM1b scores to VEP annotations from UCLA's Hoffman2.
