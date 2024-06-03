@@ -35,7 +35,7 @@ Download the results from BioMart and upload them to your Google Drive data fold
 qrsh -l h_rt=12:00:00,h_data=20G
 ```
 
-The python code may be prompted like so, where `$output` and `$uniprot_id` are replaced with the appropriate filepaths and filenames. 
+The python code may be prompted like so, where `$output` and `$uniprot_id` are replaced with the appropriate filepaths and filenames:
 ```
 module load python
 python /u/project/arboleda/DATA/OTHER/ESM1b_scores/get_variant_scores.py -o $output $uniprot_id
