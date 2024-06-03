@@ -8,8 +8,9 @@ Download the .ipynb from this repository and upload it onto your personal Google
 
 At cell [2], there are variables that needs user input. For `filepath`, please replace the filepath after "MyDrive/" with the folder where you will be uploading all your data. For `filename`, please replace the quoted text with the filename of your outputted VEP annotations.
 
-`filepath = "/content/drive/MyDrive/data/arboleda/"
-filename = "ESM1b_test_vep.txt"`
+`filepath = "/content/drive/MyDrive/data/arboleda/"`
+
+`filename = "ESM1b_test_vep.txt"`
 
 # BioMart settings
 
