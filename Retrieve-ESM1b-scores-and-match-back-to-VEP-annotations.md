@@ -1,7 +1,7 @@
 ESM1b ([paper](https://www.nature.com/articles/s41588-023-01465-0), [visualization tool](https://huggingface.co/spaces/ntranoslab/esm_variants)) is a 650-million-parameter protein language model able to predict all ~450 million possible missense variant effects in the human genome.
 # Using Google Colab
 
-This program requires Ensembl's Variant Effect Predictor [(VEP)](https://github.com/samanthaleejensen/VEP/wiki) annotations as an input file.
+This program requires Ensembl Variant Effect Predictor [(VEP)](https://github.com/samanthaleejensen/VEP/wiki) annotations as an input file.
 
 An [example file](https://drive.google.com/drive/folders/1dMUvdxTmHDdlTdraov8LQWz3miLvw5d3?usp=sharing) of VEP annotations called "ESM1b_test_vep.txt" along with associated data files can be used to test implementation. It includes 36 risk variants for coccidioidomycosis compiled from previous literature by Samantha L. Niles-Jensen.
 
