@@ -15,7 +15,7 @@ filename = "ESM1b_test_vep.txt"`
 
 After running cell [2], a file will appear in your Google Drive data folder called "biomart.csv". This file must be uploaded onto [BioMart](http://useast.ensembl.org/biomart/martview/) to find the UniProtKB IDs that VEP missed. Enter the following settings:
 
-Ensembl Genes 112 > Human genes (GRCh38.p14)
+`Ensembl Genes 112 > Human genes (GRCh38.p14)
 
 Filters > Gene > Input external references ID list [Max 500 advised] > Protein stable ID(s) [e.g. ENSP00000000233] > Choose File > biomart.csv
 
@@ -25,7 +25,7 @@ Uncheck Gene stable ID, Gene stable ID version, Transcript stable ID, Transcript
 
 Attributes > External > UniProtKB Gene Name ID, UniProtKB isoform ID
 
-Results > Unique results only > Go
+Results > Unique results only > Go`
 
 # get_variant_scores.py
 
