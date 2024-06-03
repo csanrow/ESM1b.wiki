@@ -5,6 +5,8 @@ This program requires Ensembl Variant Effect Predictor [(VEP)](https://github.co
 
 An [example file](https://drive.google.com/drive/folders/1dMUvdxTmHDdlTdraov8LQWz3miLvw5d3?usp=sharing) of VEP annotations called "ESM1b_test_vep.txt" along with associated data files can be used to test implementation. It includes 36 risk variants for coccidioidomycosis compiled from previous literature by Samantha L. Niles-Jensen.
 
+You can view the original Google Colab notebook [here](https://colab.research.google.com/drive/1SPfVv_gy1vQqoIQb1SWdFj7F2Jpb81bc?usp=sharing).
+
 Download the .ipynb from this repository and upload it onto your personal Google Drive to use. Run each cell by pressing the "play" button on the upper-left corner and follow the prompts in the notebook. 
 
 At cell [2], there are variables that need user input. For `filepath`, please replace the filepath after "MyDrive/" with the folder where you will be uploading all your data. For `filename`, please replace the quoted text with the filename of your outputted VEP annotations.
