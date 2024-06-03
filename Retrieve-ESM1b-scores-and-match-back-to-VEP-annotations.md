@@ -7,7 +7,7 @@ An [example file](https://drive.google.com/drive/folders/1dMUvdxTmHDdlTdraov8LQW
 
 Download the .ipynb from this repository and upload it onto your personal Google Drive to use. Run each cell by pressing the "play" button on the upper-left corner and follow the prompts in the notebook. 
 
-At cell [2], there are variables that needs user input. For `filepath`, please replace the filepath after "MyDrive/" with the folder where you will be uploading all your data. For `filename`, please replace the quoted text with the filename of your outputted VEP annotations.
+At cell [2], there are variables that need user input. For `filepath`, please replace the filepath after "MyDrive/" with the folder where you will be uploading all your data. For `filename`, please replace the quoted text with the filename of your outputted VEP annotations.
 
 ```
 filepath = "/content/drive/MyDrive/data/arboleda/"
