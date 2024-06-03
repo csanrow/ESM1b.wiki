@@ -20,6 +20,7 @@ Ensembl Genes 112 > Human genes (GRCh38.p14)
 Filters > Gene > Input external references ID list [Max 500 advised] > Protein stable ID(s) [e.g. ENSP00000000233] > Choose File > biomart.csv
 
 Attributes > Gene > Ensembl > Protein stable ID
+
 Uncheck Gene stable ID, Gene stable ID version, Transcript stable ID, Transcript stable ID version
 
 Attributes > External > UniProtKB Gene Name ID, UniProtKB isoform ID
