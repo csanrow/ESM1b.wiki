@@ -44,7 +44,7 @@ Alternatively, you may use `get_ESM1b.sh`. This program will also allow you to s
 
 Replace the text following `dir=` with the filepath of your personal directory on Hoffman2.
 ```
-dir=/u/project/arboleda/csanrow/
+dir=/u/project/arboleda/bruin/
 ```
 
 The first lines of the file will allow you to submit a job and receive an email notification once it is finished.
@@ -53,7 +53,7 @@ The first lines of the file will allow you to submit a job and receive an email 
 #$ -cwd
 #$ -N ESM1b_job
 #$ -l h_data=8G,h_rt=24:00:00
-#$ -M csanrow@g.ucla.edu
+#$ -M bruin@g.ucla.edu
 #$ -m bea
 ```
 Replace the email following `#$ -M` with your personal email.
@@ -68,7 +68,8 @@ qsub get_ESM1b.sh
 ```
 
 If using `get_ESM1b.sh`, your output will be called "ESM1b_scores.csv". This file can be uploaded to your Google Drive data folder and cell [4] can be run immediately. Otherwise, if your output is NOT labeled "ESM1b_scores.csv", you must edit the following code in the Google Colab notebook with the correct name of your output file before running it.
-
-`ESM1b_scores = pd.read_csv(filepath + "ESM1b_scores.csv")`
+```
+ESM1b_scores = pd.read_csv(filepath + "ESM1b_scores.csv")
+```
 
 After running cell [4], your VEP file will appear in your Google Drive data folder with the additional column for ESM1b scores.
